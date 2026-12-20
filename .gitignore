@@ -1,8 +1,20 @@
 # Credentials
 .env
 .env.*
+*.env
 !.env.example
+/secrets/
+secrets.*
+credentials.*
+config.local.*
+*.local.json
+*.local.toml
+*.local.yaml
+*.local.yml
+*.token
+*.secret
 *.p12
+*.pfx
 *.tbk
 *.pem
 *.key

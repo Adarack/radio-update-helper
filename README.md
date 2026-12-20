@@ -33,3 +33,12 @@ Access has not been granted yet.
 - It is not a repeater directory, map or search site. To browse repeaters, use RepeaterBook.
 
 When repeater data is shown: Data courtesy of [RepeaterBook.com](https://www.repeaterbook.com/).
+
+## Secrets
+
+Keep API tokens in a `.env` file. Git ignores it, along with other common credential files; see `.gitignore`.
+Never put a token in source code, an issue or a screenshot.
+
+## License
+
+[MIT](LICENSE). This covers the code, not RepeaterBook's data.
