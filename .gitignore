@@ -1,0 +1,26 @@
+# Credentials
+.env
+.env.*
+!.env.example
+*.p12
+*.tbk
+*.pem
+*.key
+
+# Codeplugs, radio images and downloaded repeater data: personal or not redistributable.
+# Force-add small synthetic samples for tests.
+*.csv
+*.data
+*.img
+*.gpx
+*.zip
+/data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+dist/
+build/
+*.egg-info/
